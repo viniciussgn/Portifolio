@@ -251,6 +251,34 @@ textarea:focus-visible {
     padding: 1.5rem;
 }
 
+.lang-topo {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.3rem 0.75rem;
+    font-family: var(--fonte-mono);
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--texto-sec);
+    background: var(--fundo);
+    border: 1px solid var(--borda);
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+.lang-topo:hover {
+    border-color: var(--destaque);
+}
+
+.lang-topo .lang-ativo {
+    color: var(--destaque);
+}
+
+.lang-sep {
+    color: var(--borda-forte);
+}
+
 /* =========================================================
    Topo: terminal interativo
    ========================================================= */

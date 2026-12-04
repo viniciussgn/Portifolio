@@ -7,10 +7,25 @@
     <title>Vinícius Gonzalez | Desenvolvedor Back-End C# & .NET</title>
     <meta name="description" content="Portfólio de Vinícius Gonzalez, desenvolvedor back-end especializado em C#, .NET, ASP.NET MVC, SQL Server e APIs REST.">
     <meta name="theme-color" content="#0d1117">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+    <!-- Prévia do link (LinkedIn, WhatsApp etc.) -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://viniciussgn.github.io/Portifolio/">
+    <meta property="og:title" content="Vinícius Gonzalez | Desenvolvedor Back-End C# & .NET">
+    <meta property="og:description" content="Portfólio com projetos em C#, .NET, ASP.NET, SQL Server e APIs REST. Disponível para vaga de Desenvolvedor Back-End Júnior.">
+    <meta property="og:image" content="https://viniciussgn.github.io/Portifolio/img/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=20261203b">
     <script>document.documentElement.classList.add('js');</script>
 </head>
 
@@ -61,6 +76,7 @@
                 <div class="janela-barra">
                     <span class="bolinha"></span><span class="bolinha"></span><span class="bolinha"></span>
                     <span class="janela-titulo">pwsh — C:\portfolio</span>
+                    <button type="button" class="lang-topo" id="lang-topo" aria-label="Switch to English"><span data-l="pt" class="lang-ativo">PT</span><span class="lang-sep">/</span><span data-l="en">EN</span></button>
                 </div>
                 <div class="terminal-corpo" id="terminal">
                     <div class="banner">
@@ -212,10 +228,12 @@
                         <span class="tec-chip"><span class="tec-ponto" style="--cor:#512bd4;"></span><span class="str">".NET"</span>,</span>
                         <span class="tec-chip"><span class="tec-ponto" style="--cor:#0078d4;"></span><span class="str">"ASP.NET MVC"</span>,</span>
                         <span class="tec-chip"><span class="tec-ponto" style="--cor:#cc2927;"></span><span class="str">"SQL Server"</span>,</span>
+                        <span class="tec-chip"><span class="tec-ponto" style="--cor:#336791;"></span><span class="str">"PostgreSQL"</span>,</span>
                         <span class="tec-chip"><span class="tec-ponto" style="--cor:#68217a;"></span><span class="str">"Entity Framework"</span>,</span>
                         <span class="tec-chip"><span class="tec-ponto" style="--cor:#e34c26;"></span><span class="str">"HTML"</span>,</span>
                         <span class="tec-chip"><span class="tec-ponto" style="--cor:#264de4;"></span><span class="str">"CSS"</span>,</span>
                         <span class="tec-chip"><span class="tec-ponto" style="--cor:#f0db4f;"></span><span class="str">"JavaScript"</span>,</span>
+                        <span class="tec-chip"><span class="tec-ponto" style="--cor:#2496ed;"></span><span class="str">"Docker"</span>,</span>
                         <span class="tec-chip"><span class="tec-ponto" style="--cor:#f34f29;"></span><span class="str">"Git &amp; GitHub"</span></span>
                     </div>
                     <p class="codigo-linha">};</p>
@@ -304,6 +322,7 @@
                         <div class="tags">
                             <span>C#</span><span>.NET 8</span><span>Minimal API</span><span>REST</span><span>HttpClient</span><span>OBS</span>
                         </div>
+                        <a href="https://github.com/viniciussgn/viniflixtv-overlay-obs" target="_blank" rel="noopener noreferrer" class="link-projeto" data-i18n="proj.link">$ ver no GitHub ↗</a>
                     </div>
                 </article>
 
@@ -351,7 +370,7 @@
                         <div class="tags">
                             <span>ASP.NET MVC</span><span>SQL Server</span><span>Bootstrap</span>
                         </div>
-                        <a href="https://github.com/viniciussgn/ToDoList1.git" target="_blank" rel="noopener noreferrer" class="link-projeto" data-i18n="proj.link">$ ver no GitHub ↗</a>
+                        <a href="https://github.com/viniciussgn/ToDoList" target="_blank" rel="noopener noreferrer" class="link-projeto" data-i18n="proj.link">$ ver no GitHub ↗</a>
                     </div>
                 </article>
 
@@ -566,9 +585,18 @@
                 ? 'PT<span class="sb-lang-sep">/</span><span class="sb-lang-ativo">EN</span>'
                 : '<span class="sb-lang-ativo">PT</span><span class="sb-lang-sep">/</span>EN';
             botao.setAttribute('aria-label', tr('Switch to English', 'Mudar para português'));
+            const topo = document.getElementById('lang-topo');
+            topo.setAttribute('aria-label', tr('Switch to English', 'Mudar para português'));
+            topo.querySelectorAll('[data-l]').forEach(function (el) {
+                el.classList.toggle('lang-ativo', el.dataset.l === idioma);
+            });
 
             try { localStorage.setItem('idioma', idioma); } catch (e) { }
         }
+
+        document.getElementById('lang-topo').addEventListener('click', function () {
+            aplicarIdioma(idioma === 'en' ? 'pt' : 'en');
+        });
 
         document.getElementById('sb-lang').addEventListener('click', function () {
             aplicarIdioma(idioma === 'en' ? 'pt' : 'en');
