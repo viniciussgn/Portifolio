@@ -6,257 +6,365 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Vinícius Gonzalez | Desenvolvedor Back-End C# & .NET</title>
     <meta name="description" content="Portfólio de Vinícius Gonzalez, desenvolvedor back-end especializado em C#, .NET, ASP.NET MVC, SQL Server e APIs REST.">
+    <meta name="theme-color" content="#0d1117">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 
 <body>
 
-    <header class="navegacao">
-        <div class="navegacao-container">
-            <a href="#inicio" class="logo">VG<span>.</span></a>
-
-            <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal"
-                onclick="alternarMenu()">
-                <span class="menu-toggle-linha"></span>
-                <span class="menu-toggle-linha"></span>
-                <span class="menu-toggle-linha"></span>
-            </button>
-
-            <nav aria-label="Navegação principal">
-                <ul class="menu" id="menu-principal">
-                    <li><a href="#inicio" class="menu-link">Início</a></li>
-                    <li><a href="#sobre" class="menu-link">Sobre</a></li>
-                    <li><a href="#tecnologias" class="menu-link">Tecnologias</a></li>
-                    <li><a href="#experiencia" class="menu-link">Experiência</a></li>
-                    <li><a href="#projetos" class="menu-link">Projetos</a></li>
-                    <li><a href="#contato" class="menu-link">Contato</a></li>
-                </ul>
-            </nav>
+    <nav class="statusbar" aria-label="Navegação principal">
+        <a href="#inicio" class="sb-branch" aria-label="Voltar ao início">
+            <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M5 3.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm0 2.122a2.25 2.25 0 1 0-1.5 0v.878A2.25 2.25 0 0 0 5.75 8.5h1.5v2.128a2.251 2.251 0 1 0 1.5 0V8.5h1.5a2.25 2.25 0 0 0 2.25-2.25v-.878a2.25 2.25 0 1 0-1.5 0v.878a.75.75 0 0 1-.75.75h-4.5A.75.75 0 0 1 5 6.25v-.878Zm3.75 7.378a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm3-8.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Z"/></svg>
+            main
+        </a>
+        <ul class="sb-menu" id="menu-principal">
+            <li><a href="#sobre" class="menu-link" data-i18n="nav.sobre">sobre</a></li>
+            <li><a href="#tecnologias" class="menu-link">stack</a></li>
+            <li><a href="#experiencia" class="menu-link" data-i18n="nav.experiencia">experiência</a></li>
+            <li><a href="#projetos" class="menu-link" data-i18n="nav.projetos">projetos</a></li>
+            <li><a href="#contato" class="menu-link" data-i18n="nav.contato">contato</a></li>
+        </ul>
+        <button type="button" class="sb-lang" id="sb-lang" aria-label="Switch to English"><span class="sb-lang-ativo">PT</span><span class="sb-lang-sep">/</span>EN</button>
+        <div class="sb-info" aria-hidden="true">
+            <span id="sb-arquivo">Program.cs</span>
+            <span>C#</span>
+            <span>UTF-8</span>
+            <span data-i18n="nav.disponivel"><span class="sb-ponto"></span>disponível</span>
         </div>
-    </header>
+    </nav>
 
     <main>
 
         <!-- INÍCIO -->
         <section id="inicio" class="hero">
-            <div class="hero-conteudo">
-                <p class="eyebrow">Olá, seja bem-vindo(a)</p>
-                <h1>VINÍCIUS<br>GONZALEZ</h1>
-                <p class="hero-cargo">Desenvolvedor Back-End<br>C# & .NET</p>
-                <div class="hero-acoes">
-                    <a href="#projetos" class="botao-primario">Projetos</a>
-                    <a href="#contato" class="botao-secundario">Contato</a>
+            <div class="hero-fundo" aria-hidden="true">
+                <div class="hero-camada-tras">
+                    <span class="brilho brilho-a"></span>
+                    <span class="brilho brilho-b"></span>
+                    <span class="brilho brilho-c"></span>
+                </div>
+                <div class="hero-camada-meio">
+                    <span class="glifo g1">{ }</span>
+                    <span class="glifo g2">=&gt;</span>
+                    <span class="glifo g3">&lt;/&gt;</span>
+                    <span class="glifo g4">;</span>
+                    <span class="glifo g5">[ ]</span>
+                    <span class="glifo g6">#</span>
                 </div>
             </div>
 
-            <div class="hero-ilustracao" aria-hidden="true">
-                <svg viewBox="0 0 420 380" xmlns="http://www.w3.org/2000/svg">
-                    <ellipse cx="210" cy="345" rx="150" ry="14" fill="#0f1720" opacity="0.06"/>
-                    <rect x="55" y="230" width="310" height="14" rx="4" fill="#12202b"/>
-                    <rect x="70" y="244" width="18" height="70" fill="#12202b"/>
-                    <rect x="335" y="244" width="18" height="70" fill="#12202b"/>
-                    <rect x="150" y="140" width="130" height="90" rx="6" fill="#12202b"/>
-                    <rect x="160" y="150" width="110" height="66" rx="3" fill="#0a3b46"/>
-                    <rect x="170" y="160" width="45" height="6" rx="3" fill="#1fd1c9"/>
-                    <rect x="170" y="172" width="70" height="6" rx="3" fill="#1fd1c9" opacity="0.7"/>
-                    <rect x="170" y="184" width="55" height="6" rx="3" fill="#1fd1c9" opacity="0.5"/>
-                    <rect x="170" y="196" width="65" height="6" rx="3" fill="#1fd1c9" opacity="0.3"/>
-                    <rect x="204" y="230" width="22" height="14" fill="#12202b"/>
-                    <ellipse cx="215" cy="248" rx="45" ry="6" fill="#12202b"/>
-                    <rect x="60" y="235" width="70" height="55" rx="4" fill="#0f1720"/>
-                    <rect x="66" y="241" width="58" height="8" rx="2" fill="#1fd1c9"/>
-                    <rect x="66" y="253" width="40" height="8" rx="2" fill="#1fd1c9" opacity="0.6"/>
-                    <circle cx="118" cy="118" r="28" fill="#f3c9a6"/>
-                    <path d="M92 112 Q92 82 118 80 Q146 80 146 112 L146 100 Q118 96 92 100 Z" fill="#12202b"/>
-                    <path d="M85 200 Q80 150 92 118 L146 118 Q158 150 152 200 Z" fill="#12202b"/>
-                    <path d="M92 118 L118 140 L146 118 L136 130 L118 152 L100 130 Z" fill="#1fd1c9"/>
-                    <rect x="70" y="196" width="70" height="40" rx="6" fill="#0f1720"/>
-                    <circle cx="118" cy="216" r="4" fill="#1fd1c9"/>
-                </svg>
+            <div class="janela terminal-hero">
+                <div class="janela-barra">
+                    <span class="bolinha"></span><span class="bolinha"></span><span class="bolinha"></span>
+                    <span class="janela-titulo">pwsh — C:\portfolio</span>
+                </div>
+                <div class="terminal-corpo" id="terminal">
+                    <div class="banner">
+                        <div class="banner-texto">
+                            <p class="banner-meta hero-entrada">// portfolio · build 2026.12 · Sorocaba, SP</p>
+                            <h1 class="hero-entrada">Vinícius<br><span class="h1-contorno">Gonzalez</span><span class="cursor-bloco" aria-hidden="true"></span></h1>
+                            <p class="banner-cargo hero-entrada" data-i18n="hero.cargo">Desenvolvedor Back-End <span class="sep">/</span> <span class="tipo">C#</span> <span class="sep">/</span> <span class="tipo">.NET</span> <span class="sep">/</span> <span class="tipo">SQL Server</span> <span class="sep">/</span> <span class="tipo">APIs REST</span></p>
+                        </div>
+                        <div class="banner-acoes hero-entrada">
+                            <a href="curriculo-vinicius-gonzalez.pdf" class="botao-primario" target="_blank" rel="noopener" data-i18n="hero.cv">baixar currículo ↓</a>
+                            <a href="#projetos" class="botao-secundario" data-i18n="hero.proj">ver projetos</a>
+                        </div>
+                    </div>
+
+                    <div class="log" id="log">
+                        <p class="t-linha"><span class="ps">PS C:\portfolio&gt;</span> <span class="t-cmd" id="cmd-inicial">dotnet run</span></p>
+                        <p class="t-linha t-sec" data-i18n="log.restore">  Restauração concluída (0,4s)</p>
+                        <p class="t-linha t-sec">  Portfolio -&gt; bin\Release\net8.0\Portfolio.dll</p>
+                        <p class="t-linha t-ok" data-i18n="log.build">Compilação com êxito. 0 Aviso(s) 0 Erro(s)</p>
+                        <p class="t-linha"><span class="lg-info">info</span>: <span class="lg-cat">Portfolio.Perfil[0]</span></p>
+                        <p class="t-linha t-msg" data-i18n="log.formado">Formado em Análise e Desenvolvimento de Sistemas (UNIP)</p>
+                        <p class="t-linha"><span class="lg-info">info</span>: <span class="lg-cat">Portfolio.Perfil[1]</span></p>
+                        <p class="t-linha t-msg" data-i18n="log.abcaa">Desenvolvedor voluntário na ABCAA desde jan/2026</p>
+                        <p class="t-linha"><span class="lg-info">info</span>: <span class="lg-cat">Portfolio.Carreira[2]</span></p>
+                        <p class="t-linha t-msg" data-i18n="log.status">Status: disponível para vaga de Desenvolvedor Back-End Júnior</p>
+                        <p class="t-linha"><span class="lg-info">info</span>: <span class="lg-cat">Microsoft.Hosting.Lifetime[14]</span></p>
+                        <p class="t-linha t-msg">Now listening on: <a href="https://github.com/viniciussgn" target="_blank" rel="noopener noreferrer">https://github.com/viniciussgn</a></p>
+                        <p class="t-linha"><span class="lg-info">info</span>: <span class="lg-cat">Microsoft.Hosting.Lifetime[0]</span></p>
+                        <p class="t-linha t-msg" data-i18n="log.started">Application started. Digite <span class="t-cmd">help</span> ou escolha um comando abaixo.</p>
+                    </div>
+
+                    <div id="saida" aria-live="polite"></div>
+
+                    <form class="t-prompt" id="t-form" autocomplete="off">
+                        <label for="t-input" class="ps">PS C:\portfolio&gt;</label>
+                        <input id="t-input" type="text" spellcheck="false" autocapitalize="off" placeholder="digite um comando..." data-i18n-ph="ph.cmd">
+                    </form>
+
+                    <div class="t-atalhos" id="t-atalhos">
+                        <span class="t-dica" data-i18n="hero.atalhos">atalhos:</span>
+                        <button type="button" data-cmd="sobre" data-i18n="cmd.sobre">sobre</button>
+                        <button type="button" data-cmd="stack">stack</button>
+                        <button type="button" data-cmd="experiencia" data-i18n="cmd.experiencia">experiencia</button>
+                        <button type="button" data-cmd="projetos" data-i18n="cmd.projetos">projetos</button>
+                        <button type="button" data-cmd="contato" data-i18n="cmd.contato">contato</button>
+                        <button type="button" data-cmd="github">github</button>
+                        <button type="button" data-cmd="help">help</button>
+                    </div>
+                </div>
             </div>
+
+            <a href="#sobre" class="rolar" aria-label="Ir para a próxima seção" data-i18n-aria="aria.rolar">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </a>
         </section>
 
         <!-- SOBRE -->
-        <section id="sobre" class="secao secao-escura">
-            <p class="eyebrow eyebrow-centro">Sobre</p>
-            <h2 class="titulo-secao">Sobre mim</h2>
+        <section id="sobre" class="secao">
+            <div class="cabecalho-secao">
+                <p class="comentario" data-i18n="com.sobre">// 01. quem sou eu</p>
+                <h2 class="titulo-secao"><span data-i18n="tit.sobre">sobre<span class="parenteses">()</span></span></h2>
+            </div>
 
             <div class="sobre-grid">
-                <div class="sobre-texto">
-                    <p>
-                        Formado em <strong>Análise e Desenvolvimento de Sistemas</strong> pela
-                        <strong>UNIP — Universidade Paulista</strong>.
-                    </p>
-                    <p>
-                        Desenvolvedor Back-End focado em <strong>C# e .NET</strong>, construindo
-                        aplicações completas com integração a banco de dados e APIs REST. Já apliquei
-                        na prática conceitos como CRUD, arquitetura MVC, modelagem de dados e boas
-                        práticas de código em projetos como sistema de biblioteca, To-Do List e
-                        controle financeiro.
-                    </p>
-                    <p>
-                        Tenho experiência com ASP.NET MVC, SQL Server e Entity Framework, além de
-                        versionamento com Git/GitHub. Estou em constante evolução, aprofundando
-                        conhecimentos em APIs REST, Clean Code e testes automatizados — em busca da
-                        minha primeira oportunidade como Desenvolvedor Back-End Júnior.
-                    </p>
-                    <p class="sobre-localizacao">📍 Sorocaba — São Paulo</p>
-                    <a href="#contato" class="botao-secundario botao-claro">Contato</a>
+                <div class="janela sobre-texto">
+                    <div class="janela-barra">
+                        <span class="bolinha"></span><span class="bolinha"></span><span class="bolinha"></span>
+                        <span class="janela-titulo">sobre.md</span>
+                    </div>
+                    <div class="janela-corpo">
+                        <p data-i18n="sobre.p1">
+                            Formado em <strong>Análise e Desenvolvimento de Sistemas</strong> pela
+                            <strong>UNIP — Universidade Paulista</strong>.
+                        </p>
+                        <p data-i18n="sobre.p2">
+                            Desenvolvedor Back-End focado em <strong>C# e .NET</strong>, construindo
+                            aplicações completas com integração a banco de dados e APIs REST. Já apliquei
+                            na prática conceitos como CRUD, arquitetura MVC, modelagem de dados e boas
+                            práticas de código em projetos como sistema de biblioteca, To-Do List,
+                            controle financeiro e um cadastro de livros full stack com Docker.
+                        </p>
+                        <p data-i18n="sobre.p3">
+                            Tenho experiência com ASP.NET MVC, SQL Server e Entity Framework, além de
+                            versionamento com Git/GitHub. Atuo como <strong>desenvolvedor voluntário na ABCAA</strong>
+                            e concluí a trilha <strong>IA sem Limites da AWS</strong>. Estou em constante evolução,
+                            aprofundando conhecimentos em APIs REST, Clean Code e testes automatizados — em busca da
+                            minha primeira oportunidade como Desenvolvedor Back-End Júnior.
+                        </p>
+                        <p class="sobre-localizacao" data-i18n="sobre.local"><span class="kw">const</span> <span class="var">local</span> = <span class="str">"Sorocaba — São Paulo"</span>;</p>
+                        <a href="#contato" class="botao-secundario" data-i18n="btn.contato">contato()</a>
+                    </div>
                 </div>
 
-                <img src="img/perfil.png" alt="Foto de perfil de Vinícius Gonzalez" class="foto-perfil" width="240" height="240">
+                <figure class="foto-moldura">
+                    <img src="img/perfil.png" alt="Foto de perfil de Vinícius Gonzalez" class="foto-perfil" width="280" height="280">
+                    <figcaption>perfil.png</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- O QUE EU FAÇO -->
+        <section id="servicos" class="secao">
+            <div class="cabecalho-secao">
+                <p class="comentario" data-i18n="com.servicos">// 02. como posso ajudar o seu time</p>
+                <h2 class="titulo-secao"><span data-i18n="tit.servicos">oQueEuFaco<span class="parenteses">()</span></span></h2>
+            </div>
+
+            <div class="features-grid">
+                <article class="feature-card">
+                    <div class="feature-icone"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8l-4 4 4 4"/><path d="M16 8l4 4-4 4"/><path d="M13.5 5l-3 14"/></svg></div>
+                    <h3 data-i18n="f1.tit">APIs REST</h3>
+                    <p data-i18n="f1.desc">Endpoints em ASP.NET Core com rotas organizadas, validação de dados, status HTTP corretos e integração com APIs externas.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icone"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v13c0 1.55 3.36 2.8 7.5 2.8s7.5-1.25 7.5-2.8v-13"/><path d="M4.5 12c0 1.55 3.36 2.8 7.5 2.8s7.5-1.25 7.5-2.8"/></svg></div>
+                    <h3 data-i18n="f2.tit">Banco de dados</h3>
+                    <p data-i18n="f2.desc">Modelagem relacional, consultas em SQL Server e acesso a dados com Entity Framework, pensando em integridade e desempenho.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icone"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M6.5 6.5h.01M9 6.5h.01"/><path d="M8 13l-2 2 2 2M16 13l2 2-2 2"/></svg></div>
+                    <h3 data-i18n="f3.tit">Aplicações web</h3>
+                    <p data-i18n="f3.desc">Sistemas em ASP.NET MVC com CRUD completo, do banco de dados até a interface, com layout responsivo.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icone"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="5.5" r="2.2"/><circle cx="6" cy="18.5" r="2.2"/><circle cx="18" cy="7.5" r="2.2"/><path d="M6 7.7v8.6"/><path d="M18 9.7c0 4.3-5 4.3-10.3 7.4"/></svg></div>
+                    <h3 data-i18n="f4.tit">Qualidade e entrega</h3>
+                    <p data-i18n="f4.desc">Versionamento com Git e GitHub, testes automatizados e Docker para subir o ambiente inteiro com um único comando.</p>
+                </article>
             </div>
         </section>
 
         <!-- TECNOLOGIAS -->
-        <section id="tecnologias" class="secao secao-escura">
-            <p class="eyebrow eyebrow-centro">Stack</p>
-            <h2 class="titulo-secao">Tecnologias</h2>
+        <section id="tecnologias" class="secao">
+            <div class="cabecalho-secao">
+                <p class="comentario" data-i18n="com.stack">// 03. ferramentas do dia a dia</p>
+                <h2 class="titulo-secao"><span>stack<span class="parenteses">()</span></span></h2>
+            </div>
 
-            <div class="tecnologias-grid">
-                <div class="tec-badge">
-                    <span class="tec-icone" style="background:#4a1f7c;">C#</span>
-                    <span>C#</span>
+            <div class="janela">
+                <div class="janela-barra">
+                    <span class="bolinha"></span><span class="bolinha"></span><span class="bolinha"></span>
+                    <span class="janela-titulo">Stack.cs</span>
                 </div>
-                <div class="tec-badge">
-                    <span class="tec-icone" style="background:#5c2d91;">.NET</span>
-                    <span>.NET</span>
-                </div>
-                <div class="tec-badge">
-                    <span class="tec-icone" style="background:#00599c;">MVC</span>
-                    <span>ASP.NET MVC</span>
-                </div>
-                <div class="tec-badge">
-                    <span class="tec-icone" style="background:#a91e22; font-size:0.78rem;">SQL</span>
-                    <span>SQL Server</span>
-                </div>
-                <div class="tec-badge">
-                    <span class="tec-icone" style="background:#178600; font-size:0.7rem;">EF</span>
-                    <span>Entity Framework</span>
-                </div>
-                <div class="tec-badge">
-                    <span class="tec-icone" style="background:#e34c26;">&lt;/&gt;</span>
-                    <span>HTML</span>
-                </div>
-                <div class="tec-badge">
-                    <span class="tec-icone" style="background:#264de4;">{ }</span>
-                    <span>CSS</span>
-                </div>
-                <div class="tec-badge">
-                    <span class="tec-icone" style="background:#f0db4f; color:#111;">JS</span>
-                    <span>JavaScript</span>
-                </div>
-                <div class="tec-badge">
-                    <span class="tec-icone" style="background:#f34f29;">Git</span>
-                    <span>Git & GitHub</span>
+                <div class="janela-corpo">
+                    <p class="codigo-linha"><span class="kw">var</span> <span class="var">stack</span> = <span class="kw">new</span> <span class="tipo">List</span>&lt;<span class="kw">string</span>&gt;</p>
+                    <p class="codigo-linha">{</p>
+                    <div class="tecnologias-grid">
+                        <span class="tec-chip"><span class="tec-ponto" style="--cor:#9b4f96;"></span><span class="str">"C#"</span>,</span>
+                        <span class="tec-chip"><span class="tec-ponto" style="--cor:#512bd4;"></span><span class="str">".NET"</span>,</span>
+                        <span class="tec-chip"><span class="tec-ponto" style="--cor:#0078d4;"></span><span class="str">"ASP.NET MVC"</span>,</span>
+                        <span class="tec-chip"><span class="tec-ponto" style="--cor:#cc2927;"></span><span class="str">"SQL Server"</span>,</span>
+                        <span class="tec-chip"><span class="tec-ponto" style="--cor:#68217a;"></span><span class="str">"Entity Framework"</span>,</span>
+                        <span class="tec-chip"><span class="tec-ponto" style="--cor:#e34c26;"></span><span class="str">"HTML"</span>,</span>
+                        <span class="tec-chip"><span class="tec-ponto" style="--cor:#264de4;"></span><span class="str">"CSS"</span>,</span>
+                        <span class="tec-chip"><span class="tec-ponto" style="--cor:#f0db4f;"></span><span class="str">"JavaScript"</span>,</span>
+                        <span class="tec-chip"><span class="tec-ponto" style="--cor:#f34f29;"></span><span class="str">"Git &amp; GitHub"</span></span>
+                    </div>
+                    <p class="codigo-linha">};</p>
                 </div>
             </div>
         </section>
 
         <!-- EXPERIÊNCIA -->
         <section id="experiencia" class="secao">
-            <p class="eyebrow eyebrow-centro">Trajetória</p>
-            <h2 class="titulo-secao">Experiência</h2>
+            <div class="cabecalho-secao">
+                <p class="comentario" data-i18n="com.exp">// 04. git log --experiencia</p>
+                <h2 class="titulo-secao"><span data-i18n="tit.exp">experiencia<span class="parenteses">()</span></span></h2>
+            </div>
 
-            <div class="lista-itens">
-                <div class="item-linha">
-                    <span class="item-numero">01</span>
-                    <div class="item-corpo">
-                        <div class="item-cabecalho">
-                            <h3>Operador de Materiais Backflush</h3>
-                            <span class="item-periodo">ago/2024 — atual</span>
-                        </div>
-                        <p class="item-empresa">Flex · Sorocaba, São Paulo</p>
-                        <p class="item-descricao">Atuação com sistemas ERP (BAAN / FlexFlow), controle e movimentação de dados e materiais, apoio a processos logísticos e uso de tecnologia para controle de estoque.</p>
-                    </div>
-                </div>
+            <div class="timeline">
+                <article class="commit">
+                    <p class="commit-topo"><span class="commit-hash">commit a3f9c21</span> <span class="commit-ref" data-i18n="exp.head">(HEAD -&gt; atual)</span></p>
+                    <h3 data-i18n="exp1.cargo">Desenvolvedor de Software Voluntário</h3>
+                    <p class="item-empresa">ABCAA — Associação Beneficente e Cultural Amor em Ação · Sorocaba, SP</p>
+                    <p class="item-periodo" data-i18n="exp1.data">Date: jan/2026 — atual</p>
+                    <p class="item-descricao" data-i18n="exp1.desc">Apoio no desenvolvimento e manutenção de sistemas e páginas da associação, com correção de bugs, ajustes de interface, testes e versionamento com Git/GitHub.</p>
+                </article>
 
-                <div class="item-linha">
-                    <span class="item-numero">02</span>
-                    <div class="item-corpo">
-                        <div class="item-cabecalho">
-                            <h3>Assistente de logistica</h3>
-                            <span class="item-periodo">nov/2023 — mar/2024</span>
-                        </div>
-                        <p class="item-empresa">VIAMAKER® Education · Sorocaba, São Paulo</p>
-                        <p class="item-descricao">Controle de estoque e acompanhamento de movimentações de materiais, conferência de mercadorias e organização do espaço de armazenamento.</p>
-                    </div>
-                </div>
+                <article class="commit">
+                    <p class="commit-topo"><span class="commit-hash">commit 7b2e4d0</span></p>
+                    <h3 data-i18n="exp2.cargo">Operador de Materiais Backflush</h3>
+                    <p class="item-empresa">Flex · Sorocaba, SP</p>
+                    <p class="item-periodo" data-i18n="exp2.data">Date: set/2024 — nov/2026</p>
+                    <p class="item-descricao" data-i18n="exp2.desc">Atuação com sistemas ERP (BAAN / FlexFlow), controle e movimentação de dados e materiais, apoio a processos logísticos e uso de tecnologia para controle de estoque.</p>
+                </article>
+
+                <article class="commit">
+                    <p class="commit-topo"><span class="commit-hash">commit 1c8f6aa</span></p>
+                    <h3 data-i18n="exp3.cargo">Ajudante de Logística</h3>
+                    <p class="item-empresa">VIAMAKER® Education · Sorocaba, SP</p>
+                    <p class="item-periodo" data-i18n="exp3.data">Date: nov/2023 — abr/2024</p>
+                    <p class="item-descricao" data-i18n="exp3.desc">Controle de estoque e acompanhamento de movimentações de materiais, conferência de mercadorias e organização do espaço de armazenamento.</p>
+                </article>
+            </div>
 
             <div class="certificacoes">
-                <h3>Certificações</h3>
-                <div class="tags">
-                    <span>Full Stack (Java): Spring Boot, Ionic, UML, Heroku</span>
-                    <span>C# completo e OO: composição, herança, coleções, LINQ e lambda</span>
-                    <span>Funcionalidade Git: controle de versões</span>
-                    <span>Projeto 360º: da concepção à execução</span>
-                </div>
+                <h3 data-i18n="cert.tit">certificacoes<span class="parenteses">[]</span></h3>
+                <ul class="lista-cert">
+                    <li data-i18n="cert.1"><span class="check" aria-hidden="true">✓</span>IA sem Limites — AWS LATAM: IA Generativa, engenharia de prompts e agentes</li>
+                    <li><span class="check" aria-hidden="true">✓</span>Full Stack (Java): Spring Boot, Ionic, UML, Heroku</li>
+                    <li data-i18n="cert.3"><span class="check" aria-hidden="true">✓</span>C# completo e OO: composição, herança, coleções, LINQ e lambda</li>
+                    <li data-i18n="cert.4"><span class="check" aria-hidden="true">✓</span>Funcionalidade Git: controle de versões</li>
+                    <li data-i18n="cert.5"><span class="check" aria-hidden="true">✓</span>Projeto 360º: da concepção à execução</li>
+                </ul>
             </div>
         </section>
 
         <!-- PROJETOS -->
-        <section id="projetos" class="secao secao-escura">
-            <p class="eyebrow eyebrow-centro">Portfólio</p>
-            <h2 class="titulo-secao">Projetos</h2>
+        <section id="projetos" class="secao">
+            <div class="cabecalho-secao">
+                <p class="comentario" data-i18n="com.proj">// 05. coisas que eu construí</p>
+                <h2 class="titulo-secao"><span data-i18n="tit.proj">projetos<span class="parenteses">()</span></span></h2>
+            </div>
 
-            <div class="lista-itens">
-                <article class="item-linha item-projeto">
-                    <span class="item-numero">01</span>
-                    <img src="img/moneyflow.png" alt="Captura de tela do projeto Money Flow" class="item-imagem" loading="lazy">
-                    <div class="item-corpo">
-                        <div class="item-cabecalho">
-                            <h3>Money Flow</h3>
+            <div class="projetos-grid">
+                <article class="janela projeto-card">
+                    <div class="janela-barra">
+                        <span class="bolinha"></span><span class="bolinha"></span><span class="bolinha"></span>
+                        <span class="janela-titulo">cadastro-livros-fit/</span>
+                    </div>
+                    <img src="img/livros.png" alt="Captura de tela do projeto Cadastro de Livros" class="projeto-imagem" loading="lazy">
+                    <div class="projeto-corpo">
+                        <h3 data-i18n="p1.tit">Cadastro de Livros</h3>
+                        <p class="item-descricao" data-i18n="p1.desc">Aplicação full stack desenvolvida como avaliação técnica para o FIT (Instituto de Tecnologia). Permite cadastrar, buscar, editar e excluir livros com upload de capa. API REST em camadas (rotas, controllers e services), banco PostgreSQL com Prisma, testes automatizados no back-end e no front-end, e ambiente completo conteinerizado com Docker Compose.</p>
+                        <div class="tags">
+                            <span>Node.js</span><span>Express</span><span>React</span><span>TypeScript</span><span>PostgreSQL</span><span>Prisma</span><span>Docker</span><span>Jest</span>
                         </div>
-                        <p class="item-descricao">Gerenciador de finanças pessoais em monorepo, com aplicações Web, Mobile e Desktop compartilhando lógica de negócio.</p>
-                        <div class="tags tags-pequenas">
+                        <a href="https://github.com/viniciussgn/cadastro-livros-fit" target="_blank" rel="noopener noreferrer" class="link-projeto" data-i18n="proj.link">$ ver no GitHub ↗</a>
+                    </div>
+                </article>
+
+                <article class="janela projeto-card">
+                    <div class="janela-barra">
+                        <span class="bolinha"></span><span class="bolinha"></span><span class="bolinha"></span>
+                        <span class="janela-titulo">ViniflixServer/</span>
+                    </div>
+                    <img src="img/viniflix.png" alt="Live do canal ViniflixTV com o overlay: placar, estatísticas, classificação, escalação e chat" class="projeto-imagem" loading="lazy" data-i18n-alt="alt.viniflix">
+                    <div class="projeto-corpo">
+                        <h3 data-i18n="p2.tit">ViniflixTV — Overlay para OBS</h3>
+                        <p class="item-descricao" data-i18n="p2.desc">Servidor local em ASP.NET Core (Minimal API) que alimenta os overlays das minhas transmissões ao vivo no OBS: placar, relógio, estatísticas, classificação e escalação, com painel de controle, estado persistido em JSON e proxy para a API-Football para contornar o CORS do navegador do OBS.</p>
+                        <div class="tags">
+                            <span>C#</span><span>.NET 8</span><span>Minimal API</span><span>REST</span><span>HttpClient</span><span>OBS</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="janela projeto-card">
+                    <div class="janela-barra">
+                        <span class="bolinha"></span><span class="bolinha"></span><span class="bolinha"></span>
+                        <span class="janela-titulo">money-flow/</span>
+                    </div>
+                    <img src="img/moneyflow.png" alt="Captura de tela do projeto Money Flow" class="projeto-imagem" loading="lazy">
+                    <div class="projeto-corpo">
+                        <h3>Money Flow</h3>
+                        <p class="item-descricao" data-i18n="p3.desc">Projeto em equipe (PIM — UNIP). Gerenciador de finanças pessoais em monorepo, com aplicações Web, Mobile e Desktop compartilhando lógica de negócio.</p>
+                        <div class="tags">
                             <span>ASP.NET Core</span><span>.NET 9</span><span>GitHub Actions</span><span>Azure Web App</span>
                         </div>
-                        <a href="https://github.com/VictorTMendes/projeto-integrado-multidisciplinar.git" target="_blank" rel="noopener noreferrer" class="link-projeto">Ver no GitHub →</a>
+                        <a href="https://github.com/VictorTMendes/projeto-integrado-multidisciplinar.git" target="_blank" rel="noopener noreferrer" class="link-projeto" data-i18n="proj.link">$ ver no GitHub ↗</a>
                     </div>
                 </article>
 
-                <article class="item-linha item-projeto">
-                    <span class="item-numero">02</span>
-                    <img src="img/biblioteca.png" alt="Captura de tela do sistema de biblioteca" class="item-imagem" loading="lazy">
-                    <div class="item-corpo">
-                        <div class="item-cabecalho">
-                            <h3>Sistema de Biblioteca</h3>
-                        </div>
-                        <p class="item-descricao">Cadastro de livros e usuários com controle de empréstimos e devoluções, aplicando POO, banco de dados relacional e interfaces desktop.</p>
-                        <div class="tags tags-pequenas">
+                <article class="janela projeto-card">
+                    <div class="janela-barra">
+                        <span class="bolinha"></span><span class="bolinha"></span><span class="bolinha"></span>
+                        <span class="janela-titulo">BibliotecaUNIP/</span>
+                    </div>
+                    <img src="img/biblioteca.png" alt="Captura de tela do sistema de biblioteca" class="projeto-imagem" loading="lazy">
+                    <div class="projeto-corpo">
+                        <h3 data-i18n="p4.tit">Sistema de Biblioteca</h3>
+                        <p class="item-descricao" data-i18n="p4.desc">Cadastro de livros e usuários com controle de empréstimos e devoluções, aplicando POO, banco de dados relacional e interfaces desktop.</p>
+                        <div class="tags">
                             <span>C#</span><span>Windows Forms</span><span>SQL</span>
                         </div>
-                        <a href="https://github.com/viniciussgn/BibliotecaUNIP" target="_blank" rel="noopener noreferrer" class="link-projeto">Ver no GitHub →</a>
+                        <a href="https://github.com/viniciussgn/BibliotecaUNIP" target="_blank" rel="noopener noreferrer" class="link-projeto" data-i18n="proj.link">$ ver no GitHub ↗</a>
                     </div>
                 </article>
 
-                <article class="item-linha item-projeto">
-                    <span class="item-numero">03</span>
-                    <img src="img/ToDoList.png" alt="Captura de tela do projeto To-Do List" class="item-imagem" loading="lazy">
-                    <div class="item-corpo">
-                        <div class="item-cabecalho">
-                            <h3>To-Do List</h3>
-                        </div>
-                        <p class="item-descricao">Lista de tarefas com adição, edição, filtro e exclusão. Backend completo em C# e SQL Server, com layout responsivo.</p>
-                        <div class="tags tags-pequenas">
+                <article class="janela projeto-card">
+                    <div class="janela-barra">
+                        <span class="bolinha"></span><span class="bolinha"></span><span class="bolinha"></span>
+                        <span class="janela-titulo">ToDoList/</span>
+                    </div>
+                    <img src="img/ToDoList.png" alt="Captura de tela do projeto To-Do List" class="projeto-imagem" loading="lazy">
+                    <div class="projeto-corpo">
+                        <h3>To-Do List</h3>
+                        <p class="item-descricao" data-i18n="p5.desc">Lista de tarefas com adição, edição, filtro e exclusão. Backend completo em C# e SQL Server, com layout responsivo.</p>
+                        <div class="tags">
                             <span>ASP.NET MVC</span><span>SQL Server</span><span>Bootstrap</span>
                         </div>
-                        <a href="https://github.com/viniciussgn/ToDoList1.git" target="_blank" rel="noopener noreferrer" class="link-projeto">Ver no GitHub →</a>
+                        <a href="https://github.com/viniciussgn/ToDoList1.git" target="_blank" rel="noopener noreferrer" class="link-projeto" data-i18n="proj.link">$ ver no GitHub ↗</a>
                     </div>
                 </article>
 
-                <article class="item-linha item-projeto">
-                    <span class="item-numero">04</span>
-                    <img src="img/Sem título.png" alt="Captura de tela do site de portfólio" class="item-imagem" loading="lazy">
-                    <div class="item-corpo">
-                        <div class="item-cabecalho">
-                            <h3>Portfólio Interativo</h3>
-                        </div>
-                        <p class="item-descricao">Este site — feito do zero, com navegação fluida, responsividade e integração direta com WhatsApp.</p>
-                        <div class="tags tags-pequenas">
+                <article class="janela projeto-card">
+                    <div class="janela-barra">
+                        <span class="bolinha"></span><span class="bolinha"></span><span class="bolinha"></span>
+                        <span class="janela-titulo">Portifolio/</span>
+                    </div>
+                    <img src="img/portfolio.png" alt="Captura de tela do site de portfólio" class="projeto-imagem" loading="lazy">
+                    <div class="projeto-corpo">
+                        <h3 data-i18n="p6.tit">Portfólio Interativo</h3>
+                        <p class="item-descricao" data-i18n="p6.desc">Este site — feito do zero, com terminal interativo que aceita comandos, visual de editor de código, responsividade e integração direta com WhatsApp.</p>
+                        <div class="tags">
                             <span>HTML</span><span>CSS</span><span>JavaScript</span>
                         </div>
                     </div>
@@ -264,42 +372,66 @@
             </div>
         </section>
 
+        <!-- CHAMADA FINAL -->
+        <section id="cta" class="closing-cta">
+            <div class="closing-conteudo">
+                <p class="comentario">// EOF</p>
+                <h2 data-i18n="cta.tit">Pronto para fazer o primeiro <span class="destaque-txt">commit</span> no seu time.</h2>
+                <p class="closing-sub" data-i18n="cta.sub">Estou disponível para vagas de Desenvolvedor Back-End Júnior. Baixe meu currículo ou me chame para uma conversa.</p>
+                <div class="closing-acoes">
+                    <a href="curriculo-vinicius-gonzalez.pdf" class="botao-primario botao-grande" target="_blank" rel="noopener" data-i18n="cta.cv">baixar currículo ↓</a>
+                    <a href="https://wa.me/5515981190513" class="botao-secundario botao-grande" target="_blank" rel="noopener noreferrer" data-i18n="cta.whats">chamar no WhatsApp ↗</a>
+                </div>
+            </div>
+        </section>
+
         <!-- CONTATO -->
         <section id="contato" class="secao">
-            <p class="eyebrow eyebrow-centro">Contato</p>
-            <h2 class="titulo-secao">Vamos conversar</h2>
-            <p class="contato-subtitulo">Gostou do meu trabalho? Envie uma mensagem ou fale comigo pelos canais abaixo.</p>
+            <div class="cabecalho-secao">
+                <p class="comentario" data-i18n="com.contato">// 06. bora conversar?</p>
+                <h2 class="titulo-secao"><span data-i18n="tit.contato">contato<span class="parenteses">()</span></span></h2>
+            </div>
+            <p class="contato-subtitulo" data-i18n="contato.sub">Gostou do meu trabalho? Envie uma mensagem ou fale comigo pelos canais abaixo.</p>
 
             <div class="contato-grid">
-                <div class="contato-info">
-                    <a href="mailto:viniciusggonzalez@gmail.com" class="contato-linha">
-                        <span class="contato-rotulo">E-mail</span>
-                        <span>viniciusggonzalez@gmail.com</span>
-                    </a>
-                    <a href="https://wa.me/5515981190513" target="_blank" rel="noopener noreferrer" class="contato-linha">
-                        <span class="contato-rotulo">WhatsApp</span>
-                        <span>+55 (15) 98119-0513</span>
-                    </a>
-                    <a href="https://www.linkedin.com/in/viniciusggonzalez" target="_blank" rel="noopener noreferrer" class="contato-linha">
-                        <span class="contato-rotulo">LinkedIn</span>
-                        <span>/in/viniciusggonzalez</span>
-                    </a>
-                    <a href="https://github.com/viniciussgn" target="_blank" rel="noopener noreferrer" class="contato-linha">
-                        <span class="contato-rotulo">GitHub</span>
-                        <span>/viniciussgn</span>
-                    </a>
+                <div class="janela">
+                    <div class="janela-barra">
+                        <span class="bolinha"></span><span class="bolinha"></span><span class="bolinha"></span>
+                        <span class="janela-titulo">bash — contato.sh</span>
+                    </div>
+                    <div class="janela-corpo terminal">
+                        <a href="mailto:viniciusggonzalez@gmail.com" class="contato-linha">
+                            <span class="prompt">$</span><span class="cmd">email</span><span class="seta">→</span>viniciusggonzalez@gmail.com
+                        </a>
+                        <a href="https://wa.me/5515981190513" target="_blank" rel="noopener noreferrer" class="contato-linha">
+                            <span class="prompt">$</span><span class="cmd">whatsapp</span><span class="seta">→</span>+55 (15) 98119-0513
+                        </a>
+                        <a href="https://www.linkedin.com/in/viniciusggonzalez" target="_blank" rel="noopener noreferrer" class="contato-linha">
+                            <span class="prompt">$</span><span class="cmd">linkedin</span><span class="seta">→</span>/in/viniciusggonzalez
+                        </a>
+                        <a href="https://github.com/viniciussgn" target="_blank" rel="noopener noreferrer" class="contato-linha">
+                            <span class="prompt">$</span><span class="cmd">github</span><span class="seta">→</span>/viniciussgn
+                        </a>
+                        <p class="terminal-fim"><span class="prompt">$</span><span class="cursor" aria-hidden="true">▋</span></p>
+                    </div>
                 </div>
 
-                <form class="formulario-contato" id="formulario" onsubmit="enviarWhats(event)">
-                    <div class="grupo-form">
-                        <label for="nome" class="rotulo-form">Nome</label>
-                        <input type="text" placeholder="Como posso te chamar?" class="campo-form" id="nome" required autocomplete="name">
+                <form class="janela formulario-contato" id="formulario" onsubmit="enviarWhats(event)">
+                    <div class="janela-barra">
+                        <span class="bolinha"></span><span class="bolinha"></span><span class="bolinha"></span>
+                        <span class="janela-titulo">nova-mensagem.txt</span>
                     </div>
-                    <div class="grupo-form">
-                        <label for="mensagem" class="rotulo-form">Mensagem</label>
-                        <textarea placeholder="Conte um pouco sobre o motivo do contato" class="campo-form" id="mensagem" rows="5" required></textarea>
+                    <div class="janela-corpo">
+                        <div class="grupo-form">
+                            <label for="nome" class="rotulo-form" data-i18n="form.nome">nome:</label>
+                            <input type="text" placeholder="Como posso te chamar?" data-i18n-ph="ph.nome" class="campo-form" id="nome" required autocomplete="name">
+                        </div>
+                        <div class="grupo-form">
+                            <label for="mensagem" class="rotulo-form" data-i18n="form.msg">mensagem:</label>
+                            <textarea placeholder="Conte um pouco sobre o motivo do contato" data-i18n-ph="ph.msg" class="campo-form" id="mensagem" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="botao-form" data-i18n="form.btn">enviar --whatsapp ↗</button>
                     </div>
-                    <button type="submit" class="botao-form">Enviar pelo WhatsApp</button>
                 </form>
             </div>
         </section>
@@ -307,23 +439,148 @@
     </main>
 
     <footer class="rodape">
-        <p>Vinícius Gonzalez — <span id="ano-atual"></span>. Alguns direitos reservados.</p>
+        <p>/* Vinícius Gonzalez © <span id="ano-atual"></span> — <span data-i18n="rodape">Todos os direitos reservados.</span> */</p>
     </footer>
 
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
     <script>
-        function alternarMenu() {
-            const menu = document.querySelector('.menu');
-            const botao = document.querySelector('.menu-toggle');
-            const aberto = menu.classList.toggle('ativo');
-            botao.setAttribute('aria-expanded', aberto);
+        // ---------- Idiomas (português é o padrão) ----------
+        const EN = {
+            "hero.cargo": "Back-End Developer <span class=\"sep\">/</span> <span class=\"tipo\">C#</span> <span class=\"sep\">/</span> <span class=\"tipo\">.NET</span> <span class=\"sep\">/</span> <span class=\"tipo\">SQL Server</span> <span class=\"sep\">/</span> <span class=\"tipo\">REST APIs</span>",
+            "log.restore": "  Restore complete (0.4s)",
+            "log.build": "Build succeeded. 0 Warning(s) 0 Error(s)",
+            "log.formado": "Graduated in Systems Analysis and Development (UNIP)",
+            "log.abcaa": "Volunteer developer at ABCAA since Jan 2026",
+            "log.status": "Status: open to Junior Back-End Developer roles",
+            "log.started": "Application started. Type <span class=\"t-cmd\">help</span> or pick a command below.",
+            "hero.atalhos": "shortcuts:",
+            "cmd.sobre": "about",
+            "cmd.experiencia": "experience",
+            "cmd.projetos": "projects",
+            "cmd.contato": "contact",
+            "nav.sobre": "about",
+            "nav.experiencia": "experience",
+            "nav.projetos": "projects",
+            "nav.contato": "contact",
+            "nav.disponivel": "<span class=\"sb-ponto\"></span>available",
+            "com.sobre": "// 01. who I am",
+            "com.stack": "// 03. everyday tools",
+            "com.exp": "// 04. git log --experience",
+            "com.proj": "// 05. things I've built",
+            "com.contato": "// 06. let's talk?",
+            "tit.sobre": "about<span class=\"parenteses\">()</span>",
+            "tit.exp": "experience<span class=\"parenteses\">()</span>",
+            "tit.proj": "projects<span class=\"parenteses\">()</span>",
+            "tit.contato": "contact<span class=\"parenteses\">()</span>",
+            "sobre.p1": "Graduated in <strong>Systems Analysis and Development</strong> from <strong>UNIP — Universidade Paulista</strong>.",
+            "sobre.p2": "Back-End Developer focused on <strong>C# and .NET</strong>, building complete applications with database integration and REST APIs. I have applied concepts such as CRUD, MVC architecture, data modeling and clean code practices in projects like a library system, a To-Do List, a personal finance manager and a full stack book catalog with Docker.",
+            "sobre.p3": "I have experience with ASP.NET MVC, SQL Server and Entity Framework, plus version control with Git/GitHub. I work as a <strong>volunteer developer at ABCAA</strong> and completed the <strong>AWS “IA sem Limites”</strong> generative AI track. I keep growing in REST APIs, Clean Code and automated testing — looking for my first opportunity as a Junior Back-End Developer.",
+            "sobre.local": "<span class=\"kw\">const</span> <span class=\"var\">location</span> = <span class=\"str\">\"Sorocaba — São Paulo, Brazil\"</span>;",
+            "btn.contato": "contact()",
+            "exp.head": "(HEAD -&gt; current)",
+            "exp1.cargo": "Volunteer Software Developer",
+            "exp1.data": "Date: Jan 2026 — present",
+            "exp1.desc": "Supporting the development and maintenance of the association's systems and web pages, including bug fixes, UI adjustments, testing and version control with Git/GitHub.",
+            "exp2.cargo": "Backflush Materials Operator",
+            "exp2.data": "Date: Sep 2024 — Nov 2026",
+            "exp2.desc": "Worked with ERP systems (BAAN / FlexFlow), handling data and material movements, supporting logistics processes and using technology for inventory control.",
+            "exp3.cargo": "Logistics Assistant",
+            "exp3.data": "Date: Nov 2023 — Apr 2024",
+            "exp3.desc": "Inventory control and tracking of material movements, goods inspection and organization of the storage area.",
+            "cert.tit": "certifications<span class=\"parenteses\">[]</span>",
+            "cert.1": "<span class=\"check\" aria-hidden=\"true\">✓</span>IA sem Limites — AWS LATAM: Generative AI, prompt engineering and agents",
+            "cert.3": "<span class=\"check\" aria-hidden=\"true\">✓</span>Complete C# and OOP: composition, inheritance, collections, LINQ and lambda",
+            "cert.4": "<span class=\"check\" aria-hidden=\"true\">✓</span>Git essentials: version control",
+            "cert.5": "<span class=\"check\" aria-hidden=\"true\">✓</span>360º Project: from concept to execution",
+            "p1.tit": "Book Catalog",
+            "p1.desc": "Full stack application built as a technical assessment for FIT (Instituto de Tecnologia). Create, search, edit and delete books with cover upload. Layered REST API (routes, controllers and services), PostgreSQL with Prisma, automated tests on back-end and front-end, and the whole environment containerized with Docker Compose.",
+            "p2.tit": "ViniflixTV — OBS Overlay",
+            "p2.desc": "Local ASP.NET Core server (Minimal API) that powers the overlays of my OBS live streams: scoreboard, clock, match stats, standings and line-ups, with a control panel, JSON-persisted state and a proxy to API-Football to work around CORS in OBS's browser source.",
+            "p3.desc": "Team project (PIM — UNIP). Personal finance manager in a monorepo, with Web, Mobile and Desktop apps sharing business logic.",
+            "p4.tit": "Library System",
+            "p4.desc": "Book and user registration with loan and return control, applying OOP, a relational database and desktop interfaces.",
+            "p5.desc": "Task list with create, edit, filter and delete. Full C# and SQL Server back-end with a responsive layout.",
+            "p6.tit": "Interactive Portfolio",
+            "p6.desc": "This website — built from scratch, with an interactive terminal that accepts commands, a code editor look, responsive layout and direct WhatsApp integration.",
+            "proj.link": "$ view on GitHub ↗",
+            "contato.sub": "Liked my work? Send me a message or reach me through the channels below.",
+            "form.nome": "name:",
+            "form.msg": "message:",
+            "form.btn": "send --whatsapp ↗",
+            "rodape": "All rights reserved.",
+            "ph.cmd": "type a command...",
+            "ph.nome": "What should I call you?",
+            "ph.msg": "Tell me a bit about why you are reaching out",
+            "hero.cv": "download résumé (PT) ↓",
+            "hero.proj": "view projects",
+            "aria.rolar": "Go to the next section",
+            "alt.viniflix": "ViniflixTV live stream with the overlay: scoreboard, stats, standings, line-up and chat",
+            "com.servicos": "// 02. how I can help your team",
+            "tit.servicos": "whatIDo<span class=\"parenteses\">()</span>",
+            "f1.tit": "REST APIs",
+            "f1.desc": "ASP.NET Core endpoints with organized routes, input validation, proper HTTP status codes and third-party API integration.",
+            "f2.tit": "Databases",
+            "f2.desc": "Relational modeling, SQL Server queries and data access with Entity Framework, with integrity and performance in mind.",
+            "f3.tit": "Web applications",
+            "f3.desc": "ASP.NET MVC systems with full CRUD, from the database to the interface, with a responsive layout.",
+            "f4.tit": "Quality and delivery",
+            "f4.desc": "Version control with Git and GitHub, automated tests and Docker to spin up the whole environment with a single command.",
+            "cta.tit": "Ready to make my first <span class=\"destaque-txt\">commit</span> on your team.",
+            "cta.sub": "I'm available for Junior Back-End Developer roles. Download my résumé or reach out for a chat.",
+            "cta.cv": "download résumé (PT) ↓",
+            "cta.whats": "message on WhatsApp ↗"
+        };
+
+        let idioma = 'pt';
+        const originais = {};
+
+        function tr(pt, en) {
+            return idioma === 'en' ? en : pt;
         }
 
-        document.querySelectorAll('.menu-link').forEach(function (link) {
-            link.addEventListener('click', function () {
-                document.querySelector('.menu').classList.remove('ativo');
-                document.querySelector('.menu-toggle').setAttribute('aria-expanded', 'false');
+        function aplicarIdioma(novo) {
+            idioma = novo === 'en' ? 'en' : 'pt';
+            document.documentElement.lang = idioma === 'en' ? 'en' : 'pt-br';
+
+            document.querySelectorAll('[data-i18n]').forEach(function (el, i) {
+                if (!(i in originais)) originais[i] = el.innerHTML;
+                el.innerHTML = idioma === 'en' ? EN[el.dataset.i18n] : originais[i];
             });
+            document.querySelectorAll('[data-i18n-aria]').forEach(function (el) {
+                if (!el.dataset.ariaPt) el.dataset.ariaPt = el.getAttribute('aria-label');
+                el.setAttribute('aria-label', idioma === 'en' ? EN[el.dataset.i18nAria] : el.dataset.ariaPt);
+            });
+            document.querySelectorAll('[data-i18n-alt]').forEach(function (el) {
+                if (!el.dataset.altPt) el.dataset.altPt = el.alt;
+                el.alt = idioma === 'en' ? EN[el.dataset.i18nAlt] : el.dataset.altPt;
+            });
+            document.querySelectorAll('[data-i18n-ph]').forEach(function (el) {
+                if (!el.dataset.phPt) el.dataset.phPt = el.placeholder;
+                el.placeholder = idioma === 'en' ? EN[el.dataset.i18nPh] : el.dataset.phPt;
+            });
+
+            document.title = tr('Vinícius Gonzalez | Desenvolvedor Back-End C# & .NET', 'Vinícius Gonzalez | Back-End Developer C# & .NET');
+            const botao = document.getElementById('sb-lang');
+            botao.innerHTML = idioma === 'en'
+                ? 'PT<span class="sb-lang-sep">/</span><span class="sb-lang-ativo">EN</span>'
+                : '<span class="sb-lang-ativo">PT</span><span class="sb-lang-sep">/</span>EN';
+            botao.setAttribute('aria-label', tr('Switch to English', 'Mudar para português'));
+
+            try { localStorage.setItem('idioma', idioma); } catch (e) { }
+        }
+
+        document.getElementById('sb-lang').addEventListener('click', function () {
+            aplicarIdioma(idioma === 'en' ? 'pt' : 'en');
         });
+
+        (function () {
+            const daUrl = new URLSearchParams(location.search).get('lang');
+            let salvo = null;
+            try { salvo = localStorage.getItem('idioma'); } catch (e) { }
+            const inicial = daUrl || salvo;
+            if (inicial === 'en') aplicarIdioma('en');
+        })();
 
         function enviarWhats(event) {
             event.preventDefault();
@@ -331,7 +588,10 @@
             const mensagem = document.getElementById('mensagem').value.trim();
             const telefone = '5515981190513';
 
-            const texto = `Olá, me chamo ${nome}, e estou entrando em contato sobre: ${mensagem}`;
+            const texto = tr(
+                `Olá, me chamo ${nome}, e estou entrando em contato sobre: ${mensagem}`,
+                `Hi, my name is ${nome}, and I'm reaching out about: ${mensagem}`
+            );
             const msgFormatada = encodeURIComponent(texto);
 
             const url = `https://wa.me/${telefone}?text=${msgFormatada}`;
@@ -340,6 +600,247 @@
         }
 
         document.getElementById('ano-atual').textContent = new Date().getFullYear();
+
+        // ---------- Terminal do topo ----------
+        (function () {
+            const terminal = document.getElementById('terminal');
+            const saida = document.getElementById('saida');
+            const form = document.getElementById('t-form');
+            const input = document.getElementById('t-input');
+            const linhasLog = Array.from(document.querySelectorAll('#log .t-linha'));
+            const extras = [form, document.getElementById('t-atalhos')];
+            const semAnimacao = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+            const secoes = {
+                sobre: 'sobre', about: 'sobre',
+                stack: 'tecnologias',
+                experiencia: 'experiencia', 'experiência': 'experiencia', experience: 'experiencia',
+                projetos: 'projetos', projects: 'projetos',
+                contato: 'contato', contact: 'contato'
+            };
+            const links = {
+                github: 'https://github.com/viniciussgn',
+                linkedin: 'https://www.linkedin.com/in/viniciusggonzalez',
+                whatsapp: 'https://wa.me/5515981190513',
+                cv: 'curriculo-vinicius-gonzalez.pdf',
+                curriculo: 'curriculo-vinicius-gonzalez.pdf',
+                'currículo': 'curriculo-vinicius-gonzalez.pdf',
+                resume: 'curriculo-vinicius-gonzalez.pdf'
+            };
+            function ajuda() {
+                return idioma === 'en' ? [
+                    'about         who I am',
+                    'stack         tools I use',
+                    'experience    my career so far',
+                    'projects      things I have built',
+                    'contact       get in touch',
+                    'github        open my GitHub',
+                    'linkedin      open my LinkedIn',
+                    'whatsapp      chat on WhatsApp',
+                    'cv            open my résumé (PT)',
+                    'pt | en       change language',
+                    'clear         clear the terminal'
+                ] : [
+                    'sobre         quem sou eu',
+                    'stack         tecnologias que uso',
+                    'experiencia   minha trajetória',
+                    'projetos      o que já construí',
+                    'contato       fale comigo',
+                    'github        abre meu GitHub',
+                    'linkedin      abre meu LinkedIn',
+                    'whatsapp      abre conversa no WhatsApp',
+                    'cv            abre meu currículo',
+                    'pt | en       muda o idioma',
+                    'clear         limpa o terminal'
+                ];
+            }
+
+            function linha(texto, classe) {
+                const p = document.createElement('p');
+                p.className = 't-linha' + (classe ? ' ' + classe : '');
+                p.textContent = texto;
+                saida.appendChild(p);
+                return p;
+            }
+
+            function eco(cmd) {
+                const p = document.createElement('p');
+                p.className = 't-linha';
+                const ps = document.createElement('span');
+                ps.className = 'ps';
+                ps.textContent = 'PS C:\\portfolio> ';
+                const c = document.createElement('span');
+                c.className = 't-cmd';
+                c.textContent = cmd;
+                p.append(ps, c);
+                saida.appendChild(p);
+            }
+
+            function irPara(id) {
+                setTimeout(function () {
+                    document.getElementById(id).scrollIntoView({ behavior: semAnimacao ? 'auto' : 'smooth' });
+                }, 350);
+            }
+
+            function executar(bruto) {
+                const cmd = bruto.trim();
+                const c = cmd.toLowerCase();
+                eco(cmd);
+                if (!c) return;
+
+                if (c === 'help' || c === 'ajuda' || c === '?') {
+                    linha(tr('Comandos disponíveis:', 'Available commands:'), 't-sec');
+                    ajuda().forEach(function (l) { linha('  ' + l); });
+                } else if (c === 'clear' || c === 'cls') {
+                    saida.innerHTML = '';
+                } else if (secoes[c]) {
+                    linha(tr('Abrindo', 'Opening') + ' ./' + c + '...', 't-ok');
+                    irPara(secoes[c]);
+                } else if (links[c]) {
+                    linha(tr('Abrindo ', 'Opening ') + links[c], 't-ok');
+                    window.open(links[c], '_blank', 'noopener');
+                } else if (c === 'ls' || c === 'dir') {
+                    linha(tr('sobre.md   stack.cs   experiencia.log   projetos/   contato.sh', 'about.md   stack.cs   experience.log   projects/   contact.sh'));
+                } else if (c === 'whoami') {
+                    linha(tr('vinicius — Desenvolvedor Back-End C# & .NET', 'vinicius — Back-End Developer C# & .NET'));
+                } else if (['contratar', 'sudo contratar', 'hire', 'sudo hire'].includes(c)) {
+                    linha(tr('Excelente decisão. Levando você até o contato...', 'Great choice. Taking you to the contact section...'), 't-ok');
+                    irPara('contato');
+                } else if (c === 'dotnet run') {
+                    linha(tr('O portfólio já está rodando.', 'The portfolio is already running.'), 't-sec');
+                } else if (['pt', 'portugues', 'português', 'lang pt'].includes(c)) {
+                    aplicarIdioma('pt');
+                    linha('Idioma alterado para português.', 't-ok');
+                } else if (['en', 'english', 'ingles', 'inglês', 'lang en'].includes(c)) {
+                    aplicarIdioma('en');
+                    linha('Language changed to English.', 't-ok');
+                } else {
+                    linha(tr(
+                        cmd + ' : O termo "' + cmd + '" não é reconhecido como nome de cmdlet, função ou programa. Digite "help".',
+                        cmd + ' : The term "' + cmd + '" is not recognized as the name of a cmdlet, function or program. Type "help".'
+                    ), 't-erro');
+                }
+            }
+
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                executar(input.value);
+                input.value = '';
+            });
+
+            document.querySelectorAll('#t-atalhos button').forEach(function (botao) {
+                botao.addEventListener('click', function () {
+                    executar(botao.textContent);
+                });
+            });
+
+            terminal.addEventListener('click', function (e) {
+                if (e.target === terminal || e.target.closest('#log, #saida')) {
+                    if (!window.getSelection().toString()) input.focus({ preventScroll: true });
+                }
+            });
+
+            // Animação de "dotnet run"
+            if (semAnimacao) return;
+            const cmdInicial = document.getElementById('cmd-inicial');
+            const textoCmd = cmdInicial.textContent;
+            linhasLog.slice(1).concat(extras).forEach(function (el) { el.classList.add('oculto'); });
+            cmdInicial.textContent = '';
+
+            let i = 0;
+            function digitar() {
+                cmdInicial.textContent = textoCmd.slice(0, ++i);
+                if (i < textoCmd.length) setTimeout(digitar, 90);
+                else setTimeout(mostrarLog, 450);
+            }
+
+            let n = 1;
+            function mostrarLog() {
+                if (n < linhasLog.length) {
+                    linhasLog[n].classList.remove('oculto');
+                    n++;
+                    setTimeout(mostrarLog, n <= 4 ? 260 : 110);
+                } else {
+                    extras.forEach(function (el) { el.classList.remove('oculto'); });
+                }
+            }
+
+            setTimeout(digitar, 700);
+        })();
+
+        // ---------- Barra de status: seção atual ----------
+        (function () {
+            const links = document.querySelectorAll('.menu-link');
+            const arquivo = document.getElementById('sb-arquivo');
+            const nomes = {
+                inicio: 'Program.cs', sobre: 'sobre.md', servicos: 'Servicos.cs', tecnologias: 'Stack.cs', cta: 'README.md',
+                experiencia: 'experiencia.log', projetos: 'projetos/', contato: 'contato.sh'
+            };
+            const observador = new IntersectionObserver(function (entradas) {
+                entradas.forEach(function (entrada) {
+                    if (!entrada.isIntersecting) return;
+                    const id = entrada.target.id;
+                    arquivo.textContent = nomes[id] || id;
+                    links.forEach(function (link) {
+                        link.classList.toggle('ativo-link', link.getAttribute('href') === '#' + id);
+                    });
+                });
+            }, { rootMargin: '-45% 0px -50% 0px' });
+
+            document.querySelectorAll('main section[id]').forEach(function (secao) {
+                observador.observe(secao);
+            });
+        })();
+
+        // ---------- Animações (GSAP) ----------
+        (function () {
+            const raiz = document.documentElement;
+            const reduzir = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            if (!window.gsap || !window.ScrollTrigger || reduzir) {
+                raiz.classList.remove('js');
+                return;
+            }
+            gsap.registerPlugin(ScrollTrigger);
+
+            // Entrada do topo
+            gsap.set('.terminal-hero', { opacity: 0, y: 40, scale: 0.985 });
+            gsap.set('.hero-entrada', { opacity: 0, y: 30 });
+            gsap.set('.rolar', { opacity: 0 });
+            raiz.classList.remove('js');
+
+            gsap.timeline({ defaults: { ease: 'power3.out' } })
+                .to('.terminal-hero', { opacity: 1, y: 0, scale: 1, duration: 0.8 })
+                .to('.hero-entrada', { opacity: 1, y: 0, duration: 0.7, stagger: 0.1 }, '-=0.45')
+                .to('.rolar', { opacity: 1, duration: 0.5 }, '-=0.2');
+
+            // Profundidade com o mouse
+            const hero = document.querySelector('.hero');
+            if (window.matchMedia('(pointer: fine)').matches) {
+                hero.addEventListener('mousemove', function (e) {
+                    const x = (e.clientX / window.innerWidth - 0.5) * 2;
+                    const y = (e.clientY / window.innerHeight - 0.5) * 2;
+                    gsap.to('.hero-camada-tras', { x: x * 45, y: y * 22, duration: 0.8, overwrite: 'auto' });
+                    gsap.to('.hero-camada-meio', { x: x * 22, y: y * 11, duration: 0.8, overwrite: 'auto' });
+                    gsap.to('.terminal-hero', { x: x * 6, y: y * 4, duration: 0.8, overwrite: 'auto' });
+                });
+            }
+
+            // Revelação ao rolar
+            const alvos = '.cabecalho-secao, .sobre-grid > *, .feature-card, #tecnologias .janela, .commit, .lista-cert li, .projeto-card, .closing-conteudo > *, .contato-subtitulo, .contato-grid > *';
+            gsap.set(alvos, { opacity: 0, y: 50 });
+            gsap.set('.feature-card', { rotateX: 16, transformPerspective: 900 });
+            ScrollTrigger.batch(alvos, {
+                start: 'top 88%',
+                once: true,
+                onEnter: function (lote) {
+                    gsap.to(lote, {
+                        opacity: 1, y: 0, rotateX: 0,
+                        duration: 0.8, stagger: 0.1, ease: 'power2.out',
+                        overwrite: true, clearProps: 'transform'
+                    });
+                }
+            });
+        })();
     </script>
 
 </body>
