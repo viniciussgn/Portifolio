@@ -815,6 +815,10 @@ textarea:focus-visible {
     font-size: 0.92rem;
 }
 
+.codigo-espaco {
+    margin-top: 1.5rem;
+}
+
 .tecnologias-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
